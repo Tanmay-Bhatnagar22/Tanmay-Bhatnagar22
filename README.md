@@ -93,7 +93,7 @@ An academic research web application demonstrating an explainable multimodal dee
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css" alt="Programming languages: Python, C++, C, Java, JavaScript, HTML, CSS" />
+    <img src="https://skillicons.dev/icons?i=python,cpp,c,java,js" alt="Programming languages: Python, C++, C, Java, JavaScript" />
   </a>
 </p>
 
@@ -101,7 +101,7 @@ An academic research web application demonstrating an explainable multimodal dee
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,fastapi,tailwind,vite" alt="Web and backend technologies: React, FastAPI, Tailwind CSS, Vite" />
+    <img src="https://skillicons.dev/icons?i=react,fastapi,tailwind,vite,html,css" alt="Web and backend technologies: React, FastAPI, Tailwind CSS, Vite, HTML, CSS" />
   </a>
 </p>
 
